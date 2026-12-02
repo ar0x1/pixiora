@@ -1,0 +1,209 @@
+<div align="center">
+
+<img src="banner.png" width="100%" alt="PIXIORA — by ar0x"/>
+
+<br/>
+
+### A better way to optimize images.
+
+**Compress. Convert. Compare.**
+
+<br/>
+
+<a href="https://pixiora.netlify.app">
+  <img src="https://img.shields.io/badge/EXPLORE_PIXIORA-5B9CF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore PIXIORA"/>
+</a>
+<a href="https://github.com/ar0x1/pixiora">
+  <img src="https://img.shields.io/badge/VIEW_SOURCE-18181B?style=for-the-badge&logo=github&logoColor=white" alt="View source"/>
+</a>
+
+<br/><br/>
+
+![GitHub stars](https://img.shields.io/github/stars/ar0x1/pixiora?style=flat-square&color=5B9CF8)
+![GitHub forks](https://img.shields.io/github/forks/ar0x1/pixiora?style=flat-square&color=5B9CF8)
+![GitHub issues](https://img.shields.io/github/issues/ar0x1/pixiora?style=flat-square&color=5B9CF8)
+![GitHub last commit](https://img.shields.io/github/last-commit/ar0x1/pixiora?style=flat-square&color=5B9CF8)
+
+<br/>
+
+
+</div>
+
+---
+
+## The idea behind PIXIORA
+
+**Optimize images. Keep them private.**
+
+**PIXIORA** is a simple, browser-based image compressor and converter. It processes your images directly on your device using WebAssembly and Web Workers.
+
+No uploads. No accounts. No backend. Just fast, private image optimization.
+
+## Supported formats
+
+PIXIORA supports a range of image formats, with conversion availability depending on the source, destination and browser capabilities.
+
+<img src="format.png" width="100%" alt="PIXIORA — by ar0x"/>
+
+## Built around privacy
+
+| Privacy property | Implementation |
+|:--|:--|
+| Image processing | Browser-local |
+| Image uploads | None |
+| Processing backend | None |
+| Accounts | Not required |
+| API keys | Not required |
+| Analytics | None |
+| Cookies | None |
+| Image persistence | None |
+| Preferences | Local browser storage |
+
+## Limitations
+
+| Resource | Limit |
+|:--|--:|
+| Maximum file size | 250 MB |
+| Maximum image pixels | 150 MP |
+| Maximum dimension | 16,384 px |
+| Compression quality | 50 (fixed) |
+| Encoder effort | 6 (fixed) |
+| Concurrent worker pool | Up to 4 |
+
+## Technology
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,nodejs" alt="PIXIORA technology stack"/>
+
+</div>
+
+| Technology | Purpose |
+|:--|:--|
+| React 19 | Interface |
+| TypeScript | Application logic |
+| Vite | Development and production builds |
+| Tailwind CSS 4 | Styling |
+| Zustand | State management |
+| WebAssembly | Image codecs |
+| Web Workers | Background processing |
+| Vitest | Unit and component testing |
+| Playwright | Browser and end-to-end testing |
+| axe-core | Accessibility testing |
+
+### Image processing codecs
+
+- MozJPEG
+- Squoosh PNG / OxiPNG
+- libwebp
+- libavif
+- gifenc
+- gifuct-js
+- SVGO
+- libheif
+- UTIF
+
+## Run PIXIORA locally
+
+Want to explore the code or run your own instance?
+
+### Requirements
+
+- Node.js 20 LTS or newer
+- npm 10+
+
+### Installation
+
+```bash
+# Clone PIXIORA
+git clone https://github.com/ar0x1/pixiora.git
+
+# Navigate into the project
+cd pixiora
+
+# Install dependencies
+npm install --legacy-peer-deps
+
+# Start development
+npm run dev
+```
+
+Open your browser at:
+
+```text
+http://localhost:5173
+```
+
+**No environment file, API key, database or backend server is require**.
+
+
+## Project structure
+
+```text
+pixiora/
+│
+├── public/
+│   ├── fonts/
+│   ├── icons/
+│   └── ...
+│
+├── src/
+│   ├── app/              # Application and routing
+│   ├── components/       # Interface components
+│   ├── engine/           # Image processing engine
+│   │   ├── codecs/
+│   │   ├── core/
+│   │   ├── workers/
+│   │   └── optimization/
+│   ├── hooks/            # Application hooks
+│   ├── store/            # State management
+│   ├── styles/           # Design tokens and animations
+│   ├── utils/            # Shared utilities
+│   └── types/            # TypeScript definitions
+│
+├── scripts/
+├── tests/
+│   ├── unit/
+│   ├── components/
+│   └── e2e/
+│
+├── docs/
+│   └── design-system/
+│
+├── index.html
+├── package.json
+├── vite.config.ts
+└── README.md
+```
+---
+## Connect
+
+Found something interesting? Have an idea or spotted an issue?
+
+<p> 
+  <a href="mailto:killtoneizuku@gmail.com">
+   <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" />
+  </a>
+</p>
+
+<p> <align="center">
+  OR
+</align="centre">
+</p>
+
+  - **Issues & feedback:** [GitHub Issues](https://github.com/ar0x1/pixiora/issues)
+
+---
+
+<div align="center">
+
+<img src="icon.png" width="180" alt="PIXIORA"/>
+
+### PIXIORA
+
+
+**Designed & developed by [ar0x](https://github.com/ar0x1)**
+
+<sub>Do Not Compliment.</sub>
+
+</div>
